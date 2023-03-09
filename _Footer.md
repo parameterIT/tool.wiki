@@ -1,4 +1,4 @@
-This tool is part of a thesis project at the IT University of Copenhagen.
+This tool is part of a bachelor thesis project at the IT University of Copenhagen.
 
 The project is under the AGPL-3.0 license.
 
