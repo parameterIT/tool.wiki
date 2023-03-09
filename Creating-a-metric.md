@@ -1,5 +1,5 @@
 # What is a metric?
 
-# Initial setup
+## Initial setup
 
-# Implementing your metric
+## Implementing your metric
