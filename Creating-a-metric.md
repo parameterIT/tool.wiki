@@ -47,4 +47,10 @@ class Metric(ABC):
         pass
 ```
 
-## Implementing your metric
+Behind this run method, each metric has to implement its own logic measuring the attributes that are described. The run method should return a single int or floating point number, which is then used in aggregation formulas to measure high-level attributes such as maintainability. 
+
+## The SourceCoordinator
+
+An instance of the SourceCoordinator class is passed down as each metric is initialized. 
+
+The SourceCoordinator is the single point of interaction between the BYOQM tool and the metric, resulting in a very simple and easy interaction. The SourceCoordinator class contains an abstract syntax tree and parser specific to the code being analyzed.
