@@ -1,4 +1,4 @@
-## Welcome to the tool BYOQM, Bring Your Own Quality Model.
+## Say Hi! to BYOQM, Bring Your Own Quality Model.
 
 This tool provides the possibility for developers and/or businesses to tailor the analysis parameters measured in their Software Quality Analysis.
 
