@@ -1,6 +1,6 @@
-## Say Hi! to BYOQM, Bring Your Own Quality Model.
+## BYOQM _(Bring Your Own Quality Model)_
 
-This tool provides the possibility for developers and/or businesses to tailor the analysis parameters measured in their Software Quality Analysis.
+This tool provides the possibility for developers and/or businesses to configure a specific quality model directly into a flexible and modular Software Quality Assessment Tool.
 
 The BYOQM tool allows for quick implementation of new metrics and is fully customizable from the low-level metrics measured in the actual source code to the high-level aggregation formulas that depict the overall _quality_ of the source code.
 
